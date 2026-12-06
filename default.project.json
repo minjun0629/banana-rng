@@ -1,0 +1,32 @@
+{
+  "name": "BANANA RNG",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 64,
+        "StreamingTargetRadius": 225
+      }
+    },
+    "ReplicatedStorage": {
+      "Banana": {
+        "$path": "src/Shared",
+        "Remotes": {
+          "$className": "Folder",
+          "Action": {"$className": "RemoteEvent"},
+          "Update": {"$className": "RemoteEvent"}
+        }
+      }
+    },
+    "ServerScriptService": {
+      "BananaServer": {"$path": "src/Server"}
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {"$path": "src/Client"}
+    },
+    "ServerStorage": {
+      "BananaServerAssets": {"$className": "Folder"}
+    }
+  }
+}

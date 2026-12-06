@@ -1,0 +1,920 @@
+{
+  "biomes": {
+    "Grassland": {
+      "file": "biomes/Grassland.ogg",
+      "title": "The Lantern Orchard",
+      "duration": 21.8182,
+      "loop": true
+    },
+    "Desert": {
+      "file": "biomes/Desert.ogg",
+      "title": "Dunes of Amber Peel",
+      "duration": 25.6,
+      "loop": true
+    },
+    "Snowfield": {
+      "file": "biomes/Snowfield.ogg",
+      "title": "Rime at the Orchard Gates",
+      "duration": 28.2353,
+      "loop": true
+    },
+    "Volcanic": {
+      "file": "biomes/Volcanic.ogg",
+      "title": "The Ferrous Fruit",
+      "duration": 19.2,
+      "loop": true
+    },
+    "Ocean": {
+      "file": "biomes/Ocean.ogg",
+      "title": "Under the Crescent Pier",
+      "duration": 24.0,
+      "loop": true
+    },
+    "Forest": {
+      "file": "biomes/Forest.ogg",
+      "title": "Golden Canopy",
+      "duration": 21.3333,
+      "loop": true
+    },
+    "Corrupted": {
+      "file": "biomes/Corrupted.ogg",
+      "title": "The Orchard Takes Root Below",
+      "duration": 30.0,
+      "loop": true
+    },
+    "Celestial": {
+      "file": "biomes/Celestial.ogg",
+      "title": "The Sixth Moon of the Peel",
+      "duration": 27.0422,
+      "loop": true
+    },
+    "Void": {
+      "file": "biomes/Void.ogg",
+      "title": "An Orbit With No Centre",
+      "duration": 30.9677,
+      "loop": true
+    }
+  },
+  "events": {
+    "BloodMoon": {
+      "file": "events/BloodMoon.ogg",
+      "title": "Bloodseed Procession",
+      "duration": 20.0,
+      "loop": true
+    },
+    "MeteorShower": {
+      "file": "events/MeteorShower.ogg",
+      "title": "Comets Over Gold",
+      "duration": 16.8421,
+      "loop": true
+    },
+    "SolarEclipse": {
+      "file": "events/SolarEclipse.ogg",
+      "title": "When the Crown Goes Dark",
+      "duration": 26.6667,
+      "loop": true
+    },
+    "VoidStorm": {
+      "file": "events/VoidStorm.ogg",
+      "title": "Weight of the Broken Branch",
+      "duration": 18.6408,
+      "loop": true
+    },
+    "GoldenHour": {
+      "file": "events/GoldenHour.ogg",
+      "title": "An Hour of Ripening",
+      "duration": 20.4255,
+      "loop": true
+    },
+    "AncientPortal": {
+      "file": "events/AncientPortal.ogg",
+      "title": "The First Waygate",
+      "duration": 22.3256,
+      "loop": true
+    }
+  },
+  "auras": {
+    "banana": {
+      "file": "auras/banana.ogg",
+      "title": "Banana",
+      "duration": 0.81,
+      "style": "orbit",
+      "rank": 1
+    },
+    "greenhorn": {
+      "file": "auras/greenhorn.ogg",
+      "title": "Greenhorn",
+      "duration": 0.81,
+      "style": "blade",
+      "rank": 1
+    },
+    "pocket_grove": {
+      "file": "auras/pocket_grove.ogg",
+      "title": "Pocket Grove",
+      "duration": 0.81,
+      "style": "garden",
+      "rank": 1
+    },
+    "peel_lantern": {
+      "file": "auras/peel_lantern.ogg",
+      "title": "Peel Lantern",
+      "duration": 0.81,
+      "style": "relic",
+      "rank": 1
+    },
+    "speckled_bunch": {
+      "file": "auras/speckled_bunch.ogg",
+      "title": "Speckled Bunch",
+      "duration": 0.81,
+      "style": "swarm",
+      "rank": 1
+    },
+    "sundried_curl": {
+      "file": "auras/sundried_curl.ogg",
+      "title": "Sundried Curl",
+      "duration": 0.81,
+      "style": "relic",
+      "rank": 1
+    },
+    "raincoat_peel": {
+      "file": "auras/raincoat_peel.ogg",
+      "title": "Raincoat Peel",
+      "duration": 0.81,
+      "style": "coral",
+      "rank": 1
+    },
+    "dewbell": {
+      "file": "auras/dewbell.ogg",
+      "title": "Dewbell",
+      "duration": 0.81,
+      "style": "bloom",
+      "rank": 1
+    },
+    "tide_peel": {
+      "file": "auras/tide_peel.ogg",
+      "title": "Tide Peel",
+      "duration": 0.81,
+      "style": "coral",
+      "rank": 1
+    },
+    "papercut_crescent": {
+      "file": "auras/papercut_crescent.ogg",
+      "title": "Papercut Crescent",
+      "duration": 0.81,
+      "style": "prism",
+      "rank": 1
+    },
+    "candy_spiral": {
+      "file": "auras/candy_spiral.ogg",
+      "title": "Candy Spiral",
+      "duration": 1.04,
+      "style": "orbit",
+      "rank": 2
+    },
+    "ember_peel": {
+      "file": "auras/ember_peel.ogg",
+      "title": "Ember Peel",
+      "duration": 1.04,
+      "style": "flame",
+      "rank": 2
+    },
+    "reef_fingers": {
+      "file": "auras/reef_fingers.ogg",
+      "title": "Reef Fingers",
+      "duration": 1.04,
+      "style": "coral",
+      "rank": 2
+    },
+    "inkblot_bunch": {
+      "file": "auras/inkblot_bunch.ogg",
+      "title": "Inkblot Bunch",
+      "duration": 1.04,
+      "style": "mask",
+      "rank": 2
+    },
+    "marsh_whistle": {
+      "file": "auras/marsh_whistle.ogg",
+      "title": "Marsh Whistle",
+      "duration": 1.04,
+      "style": "toxic",
+      "rank": 2
+    },
+    "moth_grove": {
+      "file": "auras/moth_grove.ogg",
+      "title": "Moth Grove",
+      "duration": 1.04,
+      "style": "chrysalis",
+      "rank": 2
+    },
+    "banana_compass": {
+      "file": "auras/banana_compass.ogg",
+      "title": "Banana Compass",
+      "duration": 1.04,
+      "style": "clockwork",
+      "rank": 2
+    },
+    "frostbite_bunch": {
+      "file": "auras/frostbite_bunch.ogg",
+      "title": "Frostbite Bunch",
+      "duration": 1.04,
+      "style": "frost",
+      "rank": 2
+    },
+    "apes_hoard": {
+      "file": "auras/apes_hoard.ogg",
+      "title": "Apes Hoard",
+      "duration": 1.04,
+      "style": "altar",
+      "rank": 2
+    },
+    "sugarwake": {
+      "file": "auras/sugarwake.ogg",
+      "title": "Sugarwake",
+      "duration": 1.04,
+      "style": "comet",
+      "rank": 2
+    },
+    "frozen_banana": {
+      "file": "auras/frozen_banana.ogg",
+      "title": "Frozen Banana",
+      "duration": 1.27,
+      "style": "frost",
+      "rank": 3
+    },
+    "toxic_banana": {
+      "file": "auras/toxic_banana.ogg",
+      "title": "Toxic Banana",
+      "duration": 1.27,
+      "style": "toxic",
+      "rank": 3
+    },
+    "fire_banana": {
+      "file": "auras/fire_banana.ogg",
+      "title": "Fire Banana",
+      "duration": 1.27,
+      "style": "flame",
+      "rank": 3
+    },
+    "thunder_banana": {
+      "file": "auras/thunder_banana.ogg",
+      "title": "Thunder Banana",
+      "duration": 1.27,
+      "style": "thunder",
+      "rank": 3
+    },
+    "ghost_banana": {
+      "file": "auras/ghost_banana.ogg",
+      "title": "Ghost Banana",
+      "duration": 1.27,
+      "style": "ghost",
+      "rank": 3
+    },
+    "sandclock_peel": {
+      "file": "auras/sandclock_peel.ogg",
+      "title": "Sandclock Peel",
+      "duration": 1.27,
+      "style": "clockwork",
+      "rank": 3
+    },
+    "vinebreaker": {
+      "file": "auras/vinebreaker.ogg",
+      "title": "Vinebreaker",
+      "duration": 1.27,
+      "style": "blade",
+      "rank": 3
+    },
+    "perigee_pulp": {
+      "file": "auras/perigee_pulp.ogg",
+      "title": "Perigee Pulp",
+      "duration": 1.27,
+      "style": "comet",
+      "rank": 3
+    },
+    "hollow_harbour": {
+      "file": "auras/hollow_harbour.ogg",
+      "title": "Hollow Harbour",
+      "duration": 1.27,
+      "style": "choir",
+      "rank": 3
+    },
+    "saffron_shell": {
+      "file": "auras/saffron_shell.ogg",
+      "title": "Saffron Shell",
+      "duration": 1.27,
+      "style": "chrysalis",
+      "rank": 3
+    },
+    "golden_banana": {
+      "file": "auras/golden_banana.ogg",
+      "title": "Golden Banana",
+      "duration": 1.5,
+      "style": "orbit",
+      "rank": 4
+    },
+    "cursed_banana": {
+      "file": "auras/cursed_banana.ogg",
+      "title": "Cursed Banana",
+      "duration": 1.5,
+      "style": "cursed",
+      "rank": 4
+    },
+    "ampere_crown": {
+      "file": "auras/ampere_crown.ogg",
+      "title": "Ampere Crown",
+      "duration": 1.5,
+      "style": "crown",
+      "rank": 4
+    },
+    "basalt_brood": {
+      "file": "auras/basalt_brood.ogg",
+      "title": "Basalt Brood",
+      "duration": 1.5,
+      "style": "forge",
+      "rank": 4
+    },
+    "ivory_canticle": {
+      "file": "auras/ivory_canticle.ogg",
+      "title": "Ivory Canticle",
+      "duration": 1.5,
+      "style": "choir",
+      "rank": 4
+    },
+    "prismatic_grafter": {
+      "file": "auras/prismatic_grafter.ogg",
+      "title": "Prismatic Grafter",
+      "duration": 1.5,
+      "style": "prism",
+      "rank": 4
+    },
+    "lantern_eel": {
+      "file": "auras/lantern_eel.ogg",
+      "title": "Lantern Eel",
+      "duration": 1.5,
+      "style": "coral",
+      "rank": 4
+    },
+    "salt_widow": {
+      "file": "auras/salt_widow.ogg",
+      "title": "Salt Widow",
+      "duration": 1.5,
+      "style": "mask",
+      "rank": 4
+    },
+    "moss_basilica": {
+      "file": "auras/moss_basilica.ogg",
+      "title": "Moss Basilica",
+      "duration": 1.5,
+      "style": "garden",
+      "rank": 4
+    },
+    "bloodseed": {
+      "file": "auras/bloodseed.ogg",
+      "title": "Bloodseed",
+      "duration": 1.5,
+      "style": "bloom",
+      "rank": 4
+    },
+    "king_banana": {
+      "file": "auras/king_banana.ogg",
+      "title": "King Banana",
+      "duration": 1.73,
+      "style": "crown",
+      "rank": 5
+    },
+    "cinder_regent": {
+      "file": "auras/cinder_regent.ogg",
+      "title": "Cinder Regent",
+      "duration": 1.73,
+      "style": "altar",
+      "rank": 5
+    },
+    "glacier_vault": {
+      "file": "auras/glacier_vault.ogg",
+      "title": "Glacier Vault",
+      "duration": 1.73,
+      "style": "frost",
+      "rank": 5
+    },
+    "banana_tempest": {
+      "file": "auras/banana_tempest.ogg",
+      "title": "Banana Tempest",
+      "duration": 1.73,
+      "style": "storm",
+      "rank": 5
+    },
+    "red_harvest": {
+      "file": "auras/red_harvest.ogg",
+      "title": "Red Harvest",
+      "duration": 1.73,
+      "style": "blade",
+      "rank": 5
+    },
+    "the_gilded_engine": {
+      "file": "auras/the_gilded_engine.ogg",
+      "title": "The Gilded Engine",
+      "duration": 1.73,
+      "style": "clockwork",
+      "rank": 5
+    },
+    "pale_opera": {
+      "file": "auras/pale_opera.ogg",
+      "title": "Pale Opera",
+      "duration": 1.73,
+      "style": "mask",
+      "rank": 5
+    },
+    "the_living_reliquary": {
+      "file": "auras/the_living_reliquary.ogg",
+      "title": "The Living Reliquary",
+      "duration": 1.73,
+      "style": "relic",
+      "rank": 5
+    },
+    "glass_kraken": {
+      "file": "auras/glass_kraken.ogg",
+      "title": "Glass Kraken",
+      "duration": 1.73,
+      "style": "coral",
+      "rank": 5
+    },
+    "sable_germination": {
+      "file": "auras/sable_germination.ogg",
+      "title": "Sable Germination",
+      "duration": 1.73,
+      "style": "cursed",
+      "rank": 5
+    },
+    "banana_dragon": {
+      "file": "auras/banana_dragon.ogg",
+      "title": "Banana Dragon",
+      "duration": 1.96,
+      "style": "dragon",
+      "rank": 6
+    },
+    "oroboros_orchard": {
+      "file": "auras/oroboros_orchard.ogg",
+      "title": "Oroboros Orchard",
+      "duration": 1.96,
+      "style": "garden",
+      "rank": 6
+    },
+    "the_peel_forge": {
+      "file": "auras/the_peel_forge.ogg",
+      "title": "The Peel Forge",
+      "duration": 1.96,
+      "style": "forge",
+      "rank": 6
+    },
+    "cathedral_moth": {
+      "file": "auras/cathedral_moth.ogg",
+      "title": "Cathedral Moth",
+      "duration": 1.96,
+      "style": "chrysalis",
+      "rank": 6
+    },
+    "rime_herald": {
+      "file": "auras/rime_herald.ogg",
+      "title": "Rime Herald",
+      "duration": 1.96,
+      "style": "choir",
+      "rank": 6
+    },
+    "mirage_coil": {
+      "file": "auras/mirage_coil.ogg",
+      "title": "Mirage Coil",
+      "duration": 1.96,
+      "style": "storm",
+      "rank": 6
+    },
+    "omen_brood": {
+      "file": "auras/omen_brood.ogg",
+      "title": "Omen Brood",
+      "duration": 1.96,
+      "style": "swarm",
+      "rank": 6
+    },
+    "ironfruit_leviathan": {
+      "file": "auras/ironfruit_leviathan.ogg",
+      "title": "Ironfruit Leviathan",
+      "duration": 1.96,
+      "style": "dragon",
+      "rank": 6
+    },
+    "asterfall": {
+      "file": "auras/asterfall.ogg",
+      "title": "Asterfall",
+      "duration": 1.96,
+      "style": "comet",
+      "rank": 6
+    },
+    "umbra_cantor": {
+      "file": "auras/umbra_cantor.ogg",
+      "title": "Umbra Cantor",
+      "duration": 1.96,
+      "style": "eclipse",
+      "rank": 6
+    },
+    "banana_god": {
+      "file": "auras/banana_god.ogg",
+      "title": "Banana God",
+      "duration": 2.19,
+      "style": "seraph",
+      "rank": 7
+    },
+    "golden_covenant": {
+      "file": "auras/golden_covenant.ogg",
+      "title": "Golden Covenant",
+      "duration": 2.19,
+      "style": "altar",
+      "rank": 7
+    },
+    "temple_of_rime": {
+      "file": "auras/temple_of_rime.ogg",
+      "title": "Temple Of Rime",
+      "duration": 2.19,
+      "style": "monolith",
+      "rank": 7
+    },
+    "the_opaline_choir": {
+      "file": "auras/the_opaline_choir.ogg",
+      "title": "The Opaline Choir",
+      "duration": 2.19,
+      "style": "choir",
+      "rank": 7
+    },
+    "dawnseed_phoenix": {
+      "file": "auras/dawnseed_phoenix.ogg",
+      "title": "Dawnseed Phoenix",
+      "duration": 2.19,
+      "style": "dragon",
+      "rank": 7
+    },
+    "nectar_of_hours": {
+      "file": "auras/nectar_of_hours.ogg",
+      "title": "Nectar Of Hours",
+      "duration": 2.19,
+      "style": "clockwork",
+      "rank": 7
+    },
+    "verdant_apostle": {
+      "file": "auras/verdant_apostle.ogg",
+      "title": "Verdant Apostle",
+      "duration": 2.19,
+      "style": "seraph",
+      "rank": 7
+    },
+    "coronal_fragment": {
+      "file": "auras/coronal_fragment.ogg",
+      "title": "Coronal Fragment",
+      "duration": 2.19,
+      "style": "eclipse",
+      "rank": 7
+    },
+    "gravity_well": {
+      "file": "auras/gravity_well.ogg",
+      "title": "Gravity Well",
+      "duration": 2.19,
+      "style": "monolith",
+      "rank": 7
+    },
+    "ivory_horizon": {
+      "file": "auras/ivory_horizon.ogg",
+      "title": "Ivory Horizon",
+      "duration": 2.19,
+      "style": "prism",
+      "rank": 7
+    },
+    "cosmic_banana": {
+      "file": "auras/cosmic_banana.ogg",
+      "title": "Cosmic Banana",
+      "duration": 2.42,
+      "style": "cosmic",
+      "rank": 8
+    },
+    "the_lunar_orchard": {
+      "file": "auras/the_lunar_orchard.ogg",
+      "title": "The Lunar Orchard",
+      "duration": 2.42,
+      "style": "universe",
+      "rank": 8
+    },
+    "choir_above_tides": {
+      "file": "auras/choir_above_tides.ogg",
+      "title": "Choir Above Tides",
+      "duration": 2.42,
+      "style": "seraph",
+      "rank": 8
+    },
+    "aster_crown": {
+      "file": "auras/aster_crown.ogg",
+      "title": "Aster Crown",
+      "duration": 2.42,
+      "style": "crown",
+      "rank": 8
+    },
+    "orchard_of_echoes": {
+      "file": "auras/orchard_of_echoes.ogg",
+      "title": "Orchard Of Echoes",
+      "duration": 2.42,
+      "style": "archive",
+      "rank": 8
+    },
+    "void_grafter": {
+      "file": "auras/void_grafter.ogg",
+      "title": "Void Grafter",
+      "duration": 2.42,
+      "style": "rift",
+      "rank": 8
+    },
+    "occult_phases": {
+      "file": "auras/occult_phases.ogg",
+      "title": "Occult Phases",
+      "duration": 2.42,
+      "style": "eclipse",
+      "rank": 8
+    },
+    "meteor_basilica": {
+      "file": "auras/meteor_basilica.ogg",
+      "title": "Meteor Basilica",
+      "duration": 2.42,
+      "style": "forge",
+      "rank": 8
+    },
+    "the_needle_of_dawn": {
+      "file": "auras/the_needle_of_dawn.ogg",
+      "title": "The Needle Of Dawn",
+      "duration": 2.42,
+      "style": "blade",
+      "rank": 8
+    },
+    "first_waygate": {
+      "file": "auras/first_waygate.ogg",
+      "title": "First Waygate",
+      "duration": 2.42,
+      "style": "rift",
+      "rank": 8
+    },
+    "banana_universe": {
+      "file": "auras/banana_universe.ogg",
+      "title": "Banana Universe",
+      "duration": 2.65,
+      "style": "universe",
+      "rank": 9
+    },
+    "causality_grove": {
+      "file": "auras/causality_grove.ogg",
+      "title": "Causality Grove",
+      "duration": 2.65,
+      "style": "garden",
+      "rank": 9
+    },
+    "horizon_dragon": {
+      "file": "auras/horizon_dragon.ogg",
+      "title": "Horizon Dragon",
+      "duration": 2.65,
+      "style": "dragon",
+      "rank": 9
+    },
+    "vesper_singularity": {
+      "file": "auras/vesper_singularity.ogg",
+      "title": "Vesper Singularity",
+      "duration": 2.65,
+      "style": "cosmic",
+      "rank": 9
+    },
+    "the_royal_orrery": {
+      "file": "auras/the_royal_orrery.ogg",
+      "title": "The Royal Orrery",
+      "duration": 2.65,
+      "style": "clockwork",
+      "rank": 9
+    },
+    "architect_of_blossoms": {
+      "file": "auras/architect_of_blossoms.ogg",
+      "title": "Architect Of Blossoms",
+      "duration": 2.65,
+      "style": "bloom",
+      "rank": 9
+    },
+    "schism_above_the_sea": {
+      "file": "auras/schism_above_the_sea.ogg",
+      "title": "Schism Above The Sea",
+      "duration": 2.65,
+      "style": "rift",
+      "rank": 9
+    },
+    "oath_of_the_sixth_wing": {
+      "file": "auras/oath_of_the_sixth_wing.ogg",
+      "title": "Oath Of The Sixth Wing",
+      "duration": 2.65,
+      "style": "seraph",
+      "rank": 9
+    },
+    "incandescent_tithe": {
+      "file": "auras/incandescent_tithe.ogg",
+      "title": "Incandescent Tithe",
+      "duration": 2.65,
+      "style": "altar",
+      "rank": 9
+    },
+    "the_inverted_regent": {
+      "file": "auras/the_inverted_regent.ogg",
+      "title": "The Inverted Regent",
+      "duration": 2.65,
+      "style": "crown",
+      "rank": 9
+    },
+    "genesis_graft": {
+      "file": "auras/genesis_graft.ogg",
+      "title": "Genesis Graft",
+      "duration": 2.88,
+      "style": "archive",
+      "rank": 10
+    },
+    "the_starving_mouth": {
+      "file": "auras/the_starving_mouth.ogg",
+      "title": "The Starving Mouth",
+      "duration": 2.88,
+      "style": "mask",
+      "rank": 10
+    },
+    "astral_decree": {
+      "file": "auras/astral_decree.ogg",
+      "title": "Astral Decree",
+      "duration": 2.88,
+      "style": "monolith",
+      "rank": 10
+    },
+    "caldera_of_suns": {
+      "file": "auras/caldera_of_suns.ogg",
+      "title": "Caldera Of Suns",
+      "duration": 2.88,
+      "style": "forge",
+      "rank": 10
+    },
+    "the_fractured_eden": {
+      "file": "auras/the_fractured_eden.ogg",
+      "title": "The Fractured Eden",
+      "duration": 2.88,
+      "style": "chrysalis",
+      "rank": 10
+    },
+    "redshift_dragon": {
+      "file": "auras/redshift_dragon.ogg",
+      "title": "Redshift Dragon",
+      "duration": 2.88,
+      "style": "dragon",
+      "rank": 10
+    },
+    "suture_of_the_deep": {
+      "file": "auras/suture_of_the_deep.ogg",
+      "title": "Suture Of The Deep",
+      "duration": 2.88,
+      "style": "coral",
+      "rank": 10
+    },
+    "a_hundred_astral_bells": {
+      "file": "auras/a_hundred_astral_bells.ogg",
+      "title": "A Hundred Astral Bells",
+      "duration": 2.88,
+      "style": "choir",
+      "rank": 10
+    },
+    "daybreak_revenant": {
+      "file": "auras/daybreak_revenant.ogg",
+      "title": "Daybreak Revenant",
+      "duration": 2.88,
+      "style": "ghost",
+      "rank": 10
+    },
+    "the_harvest_below": {
+      "file": "auras/the_harvest_below.ogg",
+      "title": "The Harvest Below",
+      "duration": 2.88,
+      "style": "cursed",
+      "rank": 10
+    },
+    "the_last_banana": {
+      "file": "auras/the_last_banana.ogg",
+      "title": "The Last Banana",
+      "duration": 4.18,
+      "style": "rift",
+      "rank": 11
+    },
+    "chorus_of_the_unborn": {
+      "file": "auras/chorus_of_the_unborn.ogg",
+      "title": "Chorus Of The Unborn",
+      "duration": 3.11,
+      "style": "choir",
+      "rank": 11
+    },
+    "quiet_after_gravity": {
+      "file": "auras/quiet_after_gravity.ogg",
+      "title": "Quiet After Gravity",
+      "duration": 3.11,
+      "style": "universe",
+      "rank": 11
+    },
+    "verdict_of_all_seeds": {
+      "file": "auras/verdict_of_all_seeds.ogg",
+      "title": "Verdict Of All Seeds",
+      "duration": 3.11,
+      "style": "blade",
+      "rank": 11
+    },
+    "a_thing_beyond_white": {
+      "file": "auras/a_thing_beyond_white.ogg",
+      "title": "A Thing Beyond White",
+      "duration": 3.11,
+      "style": "prism",
+      "rank": 11
+    },
+    "flesh_of_perihelion": {
+      "file": "auras/flesh_of_perihelion.ogg",
+      "title": "Flesh Of Perihelion",
+      "duration": 3.11,
+      "style": "comet",
+      "rank": 11
+    },
+    "unwaking_furnace": {
+      "file": "auras/unwaking_furnace.ogg",
+      "title": "Unwaking Furnace",
+      "duration": 3.11,
+      "style": "monolith",
+      "rank": 11
+    },
+    "gate_without_return": {
+      "file": "auras/gate_without_return.ogg",
+      "title": "Gate Without Return",
+      "duration": 3.11,
+      "style": "rift",
+      "rank": 11
+    },
+    "the_orchard_before_time": {
+      "file": "auras/the_orchard_before_time.ogg",
+      "title": "The Orchard Before Time",
+      "duration": 3.11,
+      "style": "archive",
+      "rank": 11
+    },
+    "crown_of_no_kingdom": {
+      "file": "auras/crown_of_no_kingdom.ogg",
+      "title": "Crown Of No Kingdom",
+      "duration": 3.11,
+      "style": "crown",
+      "rank": 11
+    },
+    "royal_graft": {
+      "file": "auras/royal_graft.ogg",
+      "title": "Royal Graft",
+      "duration": 1.73,
+      "style": "crown",
+      "rank": 5
+    },
+    "basilica_bloom": {
+      "file": "auras/basilica_bloom.ogg",
+      "title": "Basilica Bloom",
+      "duration": 1.96,
+      "style": "bloom",
+      "rank": 6
+    },
+    "aurora_forge": {
+      "file": "auras/aurora_forge.ogg",
+      "title": "Aurora Forge",
+      "duration": 2.19,
+      "style": "forge",
+      "rank": 7
+    },
+    "crown_of_orbits": {
+      "file": "auras/crown_of_orbits.ogg",
+      "title": "Crown Of Orbits",
+      "duration": 2.42,
+      "style": "cosmic",
+      "rank": 8
+    },
+    "relic_of_the_first_peel": {
+      "file": "auras/relic_of_the_first_peel.ogg",
+      "title": "Relic Of The First Peel",
+      "duration": 2.65,
+      "style": "relic",
+      "rank": 9
+    }
+  },
+  "ui": {
+    "click": {
+      "file": "ui/click.ogg",
+      "title": "Click",
+      "duration": 0.19
+    },
+    "windup": {
+      "file": "ui/windup.ogg",
+      "title": "Windup",
+      "duration": 0.48
+    },
+    "milestone": {
+      "file": "ui/milestone.ogg",
+      "title": "Milestone",
+      "duration": 1.83
+    }
+  }
+}
